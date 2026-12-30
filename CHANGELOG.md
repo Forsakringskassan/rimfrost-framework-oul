@@ -2,6 +2,22 @@
 
 Changelog of rimfrost-framework-oul.
 
+## 1.2.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([1aa57](https://github.com/Forsakringskassan/rimfrost-framework-oul/commit/1aa57401eeef82d) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([706a8](https://github.com/Forsakringskassan/rimfrost-framework-oul/commit/706a86606ce6205) renovate[bot])  
+- update dependency org.awaitility:awaitility to v4.4.0 ([17d0f](https://github.com/Forsakringskassan/rimfrost-framework-oul/commit/17d0fe55bd7ccb2) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([e14b7](https://github.com/Forsakringskassan/rimfrost-framework-oul/commit/e14b79cbd3bc366) renovate[bot])  
+## rimfrost-1_3 (2026-11-07)
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to cbc0db8 ([c693a](https://github.com/Forsakringskassan/rimfrost-framework-oul/commit/c693a892fcabfd9) renovate[bot])  
 ## 1.1.6 (2026-11-05)
 
 ### Bug Fixes
